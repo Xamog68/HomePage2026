@@ -78,6 +78,8 @@ Lezioni[45] = [ "45", "18/11/2026", "14:00", "15:00", "Enunciato della Formula d
 Lezioni[46] = [ "46", "18/11/2026", "15:00", "16:00", "Funzioni lipschitziane. Legami tra lipschitzianità e limitatezza della derivata prima. Come dedurre la limitatezza di una funzione dai suoi limiti all'infitnito." ];
 Lezioni[47] = [ "47", "19/11/2026", "09:00", "10:00", "Esempi di utilizzo dello studio di funzione: dimostrazione delle disuguaglianze che legano seno e coseno ai rispettivi polinomi di Taylor; studio di disequazioni ed equazioni." ];
 Lezioni[48] = [ "48", "19/11/2026", "10:00", "11:00", "Esempi di utilizzo dello studio di funzione: esistenza o non esistenza di max/min su insiemi non limitati, studio di iniettività/surgettività. Esercizi con parametri." ];
+Lezioni[49] = [ "49", "23/11/2026", "11:00", "12:00", "Introduzione agli integrali: notazioni, significato geometrico, funzioni a gradino, somme di Darboux inferiori e superiori, integrale inferiore e superiore. Funzione di Dirichlet." ];
+Lezioni[50] = [ "50", "23/11/2026", "12:00", "13:00", "Criterio di integrabilità. Enunciato dell'integrabilità delle funzioni monotone e delle funzioni continue (con dimostrazione nel caso delle monotone). Integrabilità della somma e del prodotto per una costante. Se una funzione è integrabile, il suo valore assoluto è integrabile." ];
 
 
 /* ============================================================
