@@ -80,6 +80,10 @@ Lezioni[47] = [ "47", "19/11/2026", "09:00", "10:00", "Esempi di utilizzo dello 
 Lezioni[48] = [ "48", "19/11/2026", "10:00", "11:00", "Esempi di utilizzo dello studio di funzione: esistenza o non esistenza di max/min su insiemi non limitati, studio di iniettività/surgettività. Esercizi con parametri." ];
 Lezioni[49] = [ "49", "23/11/2026", "11:00", "12:00", "Introduzione agli integrali: notazioni, significato geometrico, funzioni a gradino, somme di Darboux inferiori e superiori, integrale inferiore e superiore. Funzione di Dirichlet." ];
 Lezioni[50] = [ "50", "23/11/2026", "12:00", "13:00", "Criterio di integrabilità. Enunciato dell'integrabilità delle funzioni monotone e delle funzioni continue (con dimostrazione nel caso delle monotone). Integrabilità della somma e del prodotto per una costante. Se una funzione è integrabile, il suo valore assoluto è integrabile." ];
+Lezioni[51] = [ "51", "25/11/2026", "14:00", "15:00", "Proprietà dell'integrale: monotonia, il valore assoluto dell'integrale si stima con l'integrale del valore assoluto, integrabilità di max, min e prodotto. Introduzione al calcolo operativo di integrali: definizione di primitiva e funzione integrale." ];
+Lezioni[52] = [ "52", "25/11/2026", "15:00", "16:00", "Due primitive in un intervallo differiscono per una costante. Teorema della media integrale. Teorema fondamentale del calcolo integrale. Lipschitzianità della funzione integrale. Discorso sul +c negli integrali. Primitive elementari." ];
+Lezioni[53] = [ "53", "26/11/2026", "09:00", "10:00", "Formula di integrazione per parti. Esempi classici di applicazione. Tecnica del grande ritorno e dell'1 nascosto. Esempio paradossale utilizzando la formula senza estremi." ];
+Lezioni[54] = [ "54", "26/11/2026", "10:00", "11:00", "Formula di integrazione per sostituzione. Esempi classici di applicazione. Primitive di potenze di seno e coseno." ];
 
 
 /* ============================================================
@@ -90,12 +94,6 @@ Lezioni[50] = [ "50", "23/11/2026", "12:00", "13:00", "Criterio di integrabilit�
    e completare/adattare l'argomento.
    ============================================================
 
-Lezioni[__] = [ "__", "23/11/2026", "11:00", "12:00", "" ];
-Lezioni[__] = [ "__", "23/11/2026", "12:00", "13:00", "" ];
-Lezioni[__] = [ "__", "25/11/2026", "14:00", "15:00", "" ];
-Lezioni[__] = [ "__", "25/11/2026", "15:00", "16:00", "" ];
-Lezioni[__] = [ "__", "26/11/2026", "09:00", "10:00", "" ];
-Lezioni[__] = [ "__", "26/11/2026", "10:00", "11:00", "" ];
 Lezioni[__] = [ "__", "30/11/2026", "11:00", "12:00", "" ];
 Lezioni[__] = [ "__", "30/11/2026", "12:00", "13:00", "" ];
 Lezioni[__] = [ "__", "02/12/2026", "14:00", "15:00", "" ];
@@ -130,12 +128,6 @@ Lezioni[__] = [ "__", "23/12/2026", "15:00", "16:00", "" ];
 
 Classi di regolarità mai fatte!
 
-51. Introduzione agli integrali: notazioni, significato geometrico, funzioni a gradino, definizione di integrale inferiore e superiore. Funzione di Dirichlet.
-52. Criterio di integrabilità. Enunciato dell'integrabilità delle funzioni monotone e delle funzioni continue (con dimostrazione nel caso delle monotone). Prime proprietà dell'integrale: linearità, monotonia, disuguaglianza con il valore assoluto, integrabilità del prodotto, proprietà di reticolo.
-53. Additività dell'integrale rispetto alla zona di integrazione. Primitive, funzioni integrali e loro ruolo nel calcolo degli integrali. Lipschitzianità della funzione integrale. Teorema della media integrale.
-54. Teorema fondamentale del calcolo integrale. Due primitive in un intervallo differiscono per una costante. Primitive elementari. Discorso sul +c negli integrali. Integrabilità del valore assoluto.
-55. Formula di integrazione per parti. Esempi classici di applicazione. Tecnica del grande ritorno e dell'1 nascosto. Esempio paradossale utilizzando la formula senza estremi.
-56. Formula di integrazione per sostituzione. Esempi classici di applicazione. Primitive di potenze di seno e coseno.
 57. Integrazione delle funzioni razionali: descrizione dell'algoritmo, integrazione dei fratti semplici.
 58. Precisazioni sui passi dell'algoritmo per integrare le funzioni razionali: fattorizzazione reale di polinomi, dimostrazione della decomposizione in fratti semplici, trucco per risolvere velocemente il sistema lineare.
 59. Sostituzioni razionalizzanti: funzioni razionali di esponenziali, radici qualunque di funzioni razionali di primo grado, radici quadrate di polinomi di secondo grado.
