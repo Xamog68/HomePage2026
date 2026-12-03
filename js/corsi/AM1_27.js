@@ -84,6 +84,14 @@ Lezioni[51] = [ "51", "25/11/2026", "14:00", "15:00", "Proprietà dell'integrale
 Lezioni[52] = [ "52", "25/11/2026", "15:00", "16:00", "Due primitive in un intervallo differiscono per una costante. Teorema della media integrale. Teorema fondamentale del calcolo integrale. Lipschitzianità della funzione integrale. Discorso sul +c negli integrali. Primitive elementari." ];
 Lezioni[53] = [ "53", "26/11/2026", "09:00", "10:00", "Formula di integrazione per parti. Esempi classici di applicazione. Tecnica del grande ritorno e dell'1 nascosto. Esempio paradossale utilizzando la formula senza estremi." ];
 Lezioni[54] = [ "54", "26/11/2026", "10:00", "11:00", "Formula di integrazione per sostituzione. Esempi classici di applicazione. Primitive di potenze di seno e coseno." ];
+Lezioni[55] = [ "55", "30/11/2026", "11:00", "12:00", "" ];
+Lezioni[56] = [ "56", "30/11/2026", "12:00", "13:00", "" ];
+Lezioni[57] = [ "57", "02/12/2026", "14:00", "15:00", "" ];
+Lezioni[58] = [ "58", "02/12/2026", "15:00", "16:00", "" ];
+Lezioni[59] = [ "59", "03/12/2026", "09:00", "10:00", "" ];
+Lezioni[60] = [ "60", "03/12/2026", "10:00", "11:00", "" ];
+Lezioni[61] = [ "61", "03/12/2026", "14:00", "15:00", "" ];
+Lezioni[62] = [ "62", "03/12/2026", "15:00", "16:00", "" ];
 
 
 /* ============================================================
