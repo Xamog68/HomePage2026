@@ -84,14 +84,14 @@ Lezioni[51] = [ "51", "25/11/2026", "14:00", "15:00", "Proprietà dell'integrale
 Lezioni[52] = [ "52", "25/11/2026", "15:00", "16:00", "Due primitive in un intervallo differiscono per una costante. Teorema della media integrale. Teorema fondamentale del calcolo integrale. Lipschitzianità della funzione integrale. Discorso sul +c negli integrali. Primitive elementari." ];
 Lezioni[53] = [ "53", "26/11/2026", "09:00", "10:00", "Formula di integrazione per parti. Esempi classici di applicazione. Tecnica del grande ritorno e dell'1 nascosto. Esempio paradossale utilizzando la formula senza estremi." ];
 Lezioni[54] = [ "54", "26/11/2026", "10:00", "11:00", "Formula di integrazione per sostituzione. Esempi classici di applicazione. Primitive di potenze di seno e coseno." ];
-Lezioni[55] = [ "55", "30/11/2026", "11:00", "12:00", "" ];
-Lezioni[56] = [ "56", "30/11/2026", "12:00", "13:00", "" ];
-Lezioni[57] = [ "57", "02/12/2026", "14:00", "15:00", "" ];
-Lezioni[58] = [ "58", "02/12/2026", "15:00", "16:00", "" ];
-Lezioni[59] = [ "59", "03/12/2026", "09:00", "10:00", "" ];
-Lezioni[60] = [ "60", "03/12/2026", "10:00", "11:00", "" ];
-Lezioni[61] = [ "61", "03/12/2026", "14:00", "15:00", "" ];
-Lezioni[62] = [ "62", "03/12/2026", "15:00", "16:00", "" ];
+Lezioni[55] = [ "55", "30/11/2026", "11:00", "12:00", "Integrazione delle funzioni razionali: descrizione dell'algoritmo, integrazione di alcuni fratti semplici." ];
+Lezioni[56] = [ "56", "30/11/2026", "12:00", "13:00", "Complementi sui passi dell'algoritmo per integrare le funzioni razionali: fattorizzazione reale di polinomi, dimostrazione della decomposizione in fratti semplici, trucco per risolvere velocemente il sistema lineare. Integrazione dei fratti semplici con denominatore di secondo grado." ];
+Lezioni[57] = [ "57", "02/12/2026", "14:00", "15:00", "Sostituzioni razionalizzanti: funzioni razionali di esponenziali, radici qualunque di funzioni razionali di primo grado, radici quadrate di polinomi di secondo grado." ];
+Lezioni[58] = [ "58", "02/12/2026", "15:00", "16:00", "Riepilogo generale per le radici di polinomi di secondo grado. Sostituzioni razionalizzanti: formule parametriche per le funzioni razionali di seno e coseno. Interpretazione delle sostituzioni razionalizzanti in termini di parametrizzazioni razionali di curve algebriche." ];
+Lezioni[59] = [ "59", "03/12/2026", "09:00", "10:00", "Introduzione agli integrali impropri: definizione nel caso monoproblema e spezzamento nel caso con più problemi. Comportamento degli integrali impropri con potenze negative della x, sia a 0 sia all'infinito. Primi esempi di calcolo." ];
+Lezioni[60] = [ "60", "03/12/2026", "10:00", "11:00", "Criteri di convergenza per integrali impropri: confronto, confronto asintotico (casi standard e casi limite), assoluta integrabilità. Primi esempi di applicazione." ];
+Lezioni[61] = [ "61", "03/12/2026", "14:00", "15:00", "Integrali impropri con problemi in punti diversi dall'origine. Un integrale improprio all'infinito può convergere senza che la funzione tenda a zero." ];
+Lezioni[62] = [ "62", "03/12/2026", "15:00", "16:00", "Utilizzo delle simmetrie per il calcolo di integrali. Esercizi misti sul calcolo di integrali e integrali impropri. Esempio che giustifica la mancata compensazione tra pezzi divergenti negli integrali impropri." ];
 
 
 /* ============================================================
@@ -140,10 +140,6 @@ Classi di regolarità mai fatte!
 58. Precisazioni sui passi dell'algoritmo per integrare le funzioni razionali: fattorizzazione reale di polinomi, dimostrazione della decomposizione in fratti semplici, trucco per risolvere velocemente il sistema lineare.
 59. Sostituzioni razionalizzanti: funzioni razionali di esponenziali, radici qualunque di funzioni razionali di primo grado, radici quadrate di polinomi di secondo grado.
 60. Sostituzioni razionalizzanti: formule parametriche per le funzioni razionali di seno e coseno. Interpretazione delle sostituzioni razionalizzanti in termini di parametrizzazioni razionali di curve algebriche.
-61. Utilizzo delle simmetrie per il calcolo di integrali. Integrali del quadrato di seno e coseno tra estremi multipli di un angolo retto. Integrali di funzioni pari/dispari. Esempi finali sul calcolo di primitive.
-62. Introduzione agli integrali impropri: definizione nel caso monoproblema e spezzamento nel caso con più problemi. Comportamento degli integrali impropri con potenze negative della x, sia a 0 sia all'infinito. Primi esempi di calcolo.
-63. Criteri di convergenza per integrali impropri: confronto, confronto asintotico (casi standard e casi limite), assoluta integrabilità. Primi esempi di applicazione.
-64. Integrali impropri con problemi in punti diversi dall'origine. Ulteriori esempi di studio della convergenza di integrali impropri. Un integrale improprio all'infinito può convergere senza che la funzione tenda a zero.
 65. Esempi classici di integrali oscillanti (integrali di Dirichlet e di Fresnel) trattati mediante integrazione per parti. Metodo dei triangolini (o rettangolini) per mostrare la non assoluta integrabilità degli stessi.
 66. Criterio di Dirichlet per la convergenza di integrali impropri e di serie. Lemma di Abel (sommazione per parti).
 67. Confronto serie-integrali e applicazioni (convergenza di serie, stima di sommatorie, stima delle code di serie).
