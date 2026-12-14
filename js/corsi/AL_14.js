@@ -1,7 +1,6 @@
 var NomeCorso = "Algebra Lineare 2013/2014";
 var ArchivioCorso = "AL/AL_14";
 var PrefissoFile = "AL_14_L";
-var Percorso = MEDIA.lezioni + "ALAM2_14/ALAM2_14_L";
 var CifreNumeroLezione = 3;
 var SchedaCorso = {
   nome: "Algebra Lineare",

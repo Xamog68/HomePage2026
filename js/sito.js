@@ -375,7 +375,8 @@ function generaDocumentiCorso() {
 function generaTabellaLezioni() {
   if (
     typeof Lezioni === "undefined" ||
-    typeof Percorso === "undefined"
+    typeof ArchivioCorso === "undefined" ||
+    typeof PrefissoFile === "undefined"
   ) {
     return;
   }
@@ -527,16 +528,11 @@ function generaRigheLezioni(corpoTabella) {
       "0"
     );
 
-    const usaArchivioCorso =
-      typeof ArchivioCorso !== "undefined";
+    const percorsoAvi =
+      MEDIA.archivioDidattico + ArchivioCorso + "/Avi/" + PrefissoFile;
 
-    const percorsoAvi = usaArchivioCorso
-      ? MEDIA.archivioDidattico + ArchivioCorso + "/Avi/" + PrefissoFile
-      : Percorso;
-
-    const percorsoPdf = usaArchivioCorso
-      ? MEDIA.archivioDidattico + ArchivioCorso + "/Pdf/" + PrefissoFile
-      : Percorso;
+    const percorsoPdf =
+      MEDIA.archivioDidattico + ArchivioCorso + "/Pdf/" + PrefissoFile;
 
     const indirizzoAvi = percorsoAvi + numeroFile + ".avi";
     const indirizzoPdf = percorsoPdf + numeroFile + ".pdf";

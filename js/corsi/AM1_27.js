@@ -1,7 +1,6 @@
 var NomeCorso = "Analisi Matematica 1 - 2026/2027";
 var ArchivioCorso = "AM1/AM1_27";
 var PrefissoFile = "AM1_27_L";
-var Percorso = MEDIA.lezioni + "AM1_27/AM1_27_L";
 
 var SchedaCorso = {
   nome: "Analisi Matematica 1",
