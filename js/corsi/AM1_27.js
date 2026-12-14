@@ -26,7 +26,19 @@ var DocumentiCorso = [
     sezione: "burocrazia",
     file: "AM1_27_Programma.pdf",
     titolo: "Programma dettagliato"
-  }
+  },
+  {
+    sezione: "book",
+    file: "AM1_27_Book1.pdf",
+    titolo: "Stampato integrale delle lezioni",
+    nota: "Volume 1 — Lezioni 1–48"
+},
+{
+    sezione: "book",
+    file: "AM1_27_Book2.pdf",
+    titolo: "Stampato integrale delle lezioni",
+    nota: "Volume 2 — Christmas Edition — Lezioni 49–68"
+}
 ];
 
 
