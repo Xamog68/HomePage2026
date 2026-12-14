@@ -22,18 +22,7 @@ from typing import Iterable, Optional
 
 
 DEFAULT_HD = Path("/Volumes/HD250-1/Tablettature/Lezioni")
-DEFAULT_VIDEO = (
-    Path.home()
-    / "OneDrive - University of Pisa"
-    / "VideoLezioni"
-    / "Corsi_Universitari"
-)
-DEFAULT_RECORDING = (
-    Path.home()
-    / "OneDrive - University of Pisa"
-    / "Recording_Originali"
-    / "Lezioni_Universitarie"
-)
+from percorsi_locali import VIDEO as DEFAULT_VIDEO, RECORDING as DEFAULT_RECORDING
 
 SOURCE_EXTENSIONS = {".jnt", ".camrec", ".camproj"}
 COPY_EXTENSIONS = SOURCE_EXTENSIONS | {".avi"}

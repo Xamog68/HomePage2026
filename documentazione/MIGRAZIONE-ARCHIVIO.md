@@ -1,5 +1,13 @@
 # Migrazione dell'Archivio Didattico
 
+> **Nota del 14 dicembre 2026.** Il testo seguente conserva la storia della migrazione
+> estiva. Per le convenzioni attuali consultare [PROGETTO.md](../PROGETTO.md) e
+> [MANUALE-OPERATIVO.md](MANUALE-OPERATIVO.md). I prefissi canonici sono ora in uso
+> nei JS, `Percorso` è stato rimosso dalle videolezioni dinamiche; `Tablet` resta
+> per compatibilità e per alcuni link speciali. AM1_27 e PCM_26 si sono aggiunti
+> ai 43 corsi dell'inventario di agosto. Il CSV fisico richiede un nuovo controllo
+> su OneDrive. I numeri e i checkpoint che seguono sono storici.
+
 ## Stato attuale — 26 agosto 2026
 
 La migrazione dell'Archivio Didattico è sostanzialmente completata.

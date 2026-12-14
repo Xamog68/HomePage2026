@@ -21,13 +21,13 @@
 | `AM1_17.js` | Analisi Matematica 1 - 2016/2017 | 135 | — | — | `AM1_17_Book1.pdf` (Stampato integrale delle lezioni)<br>`AM1_17_Book2.pdf` (Stampato integrale delle lezioni)<br>`AM1_17_Book3.pdf` (Stampato integrale delle lezioni) | sì |
 | `AM1_25.js` | Analisi Matematica 1 - 2024/2025 | 120 | 2, 3 | 2, 3 | `AM1_25_Book1.pdf` (Stampato integrale delle lezioni)<br>`AM1_25_Book2.pdf` (Stampato integrale delle lezioni) | sì |
 | `AM1_26.js` | Analisi Matematica 1 - 2025/2026 | 130 | — | — | `AM1_26_Book1.pdf` (Stampato integrale delle lezioni)<br>`AM1_26_Book2.pdf` (Stampato integrale delle lezioni)<br>`AM1_26_Book3.pdf` (Stampato integrale delle lezioni) | sì |
-| `AM1_27.js` | Analisi Matematica 1 - 2026/2027 | 0 | — | — | — | — |
+| `AM1_27.js` | Analisi Matematica 1 - 2026/2027 | 68 | — | — | `AM1_27_Book1.pdf` (Stampato integrale delle lezioni)<br>`AM1_27_Book2.pdf` (Stampato integrale delle lezioni) | da verificare |
 | `AM2_07.js` | Analisi Matematica 2 - 2006/2007 | 50 | 41, 49, 50 | 41, 49, 50 | `C07_Book.pdf` (Analisi Matematica 2 — Stampato integrale delle lezioni) | sì |
 | `AM2_14.js` | Analisi Matematica 2 - 2013/2014 | 60 | — | — | `AM2_14_Book.pdf` (Stampato integrale lezioni) | sì |
 | `AM2_16.js` | Analisi Matematica 2 - 2015/2016 | 138 | 62 | — | `AM2_16_Book1.pdf` (Stampato integrale lezioni)<br>`AM2_16_Book2.pdf` (Stampato integrale lezioni)<br>`AM2_16_Book3.pdf` (Stampato integrale lezioni)<br>`AM2_16_BookTM.pdf` (Stampato integrale lezioni) | sì |
 | `AM2_18.js` | Analisi Matematica 2 - 2017/2018 | 129 | — | — | `AM2_18_Book1.pdf` (Stampato integrale lezioni)<br>`AM2_18_Book2.pdf` (Stampato integrale lezioni)<br>`AM2_18_Book3.pdf` (Stampato integrale lezioni) | sì |
 | `AM2_20.js` | Analisi Matematica 2 - 2019/2020 | 60 | — | — | `AM2_20_Book.pdf` (Stampato integrale lezioni) | sì |
-| `AM2_21.js` | Analisi Matematica 2 - 2020/2021 | 60 | — | — | `AM2_21_Book.pdf` (Stampato integrale lezioni) | sì |
+| `AM2_21.js` | Analisi Matematica 2 - 2020/2021 | 60 | non previsti | — | `AM2_21_Book.pdf` (Stampato integrale lezioni) | sì |
 | `AM2_23.js` | Complementi di Analisi Matematica - 2022/2023 | 58 | — | — | `AM2_23_Book.pdf` (Stampato integrale lezioni) | sì |
 | `AM2_24.js` | Complementi di Analisi Matematica - 2023/2024 | 56 | 1, 2 | — | `AM2_24_Book.pdf` (Stampato integrale lezioni) | sì |
 | `CdV_16.js` | Elementi di Calcolo delle Variazioni - 2015/2016 | 48 | — | — | `CdV_16_Book.pdf` (Stampato integrale lezioni) | sì |
@@ -42,6 +42,7 @@
 | `PCM_08.js` | Precorso di Matematica - 2008 | 20 | 5 | — | `PCM_08_Book.pdf` (Stampato integrale delle lezioni) | no |
 | `PCM_09.js` | Precorso di Matematica - 2009 | 10 | 3 | — | `PCM_09_Book.pdf` (Stampato integrale delle lezioni) | sì |
 | `PCM_25.js` | Precorso di Matematica - 2025 | 20 | — | — | `PCM_25_Book.pdf` (Stampato integrale delle lezioni) | sì |
+| `PCM_26.js` | Precorso di Matematica - 2026 | 8 | — | — | `PCM_26_Book.pdf` (Stampato integrale delle lezioni) | sì |
 | `SAnna_10.js` | Complementi di Matematica I - SSSUP 2009/2010 | 26 | — | — | `SA10_Book.pdf` (Stampato integrale delle lezioni) | no |
 | `SAnna_11.js` | Complementi di Matematica I - SSSUP 2010/2011 | 26 | 20 | — | `SA11_Book.pdf` (Stampato integrale lezioni) | no |
 | `SAnna_12.js` | Complementi di Matematica II - SSSUP 2011/2012 | 30 | 26 | — | `SA12_Book.pdf` (Stampato integrale delle lezioni) | no |
@@ -51,5 +52,5 @@
 
 ## Note
 
-- Ogni lezione usa il formato `[numero, data, ora iniziale, ora finale, argomento, stato video, stato PDF]`: il marcatore `"m"` in posizione 5 indica il video mancante e quello in posizione 6 il PDF mancante.
+- Ogni lezione usa il formato `[numero, data, ora iniziale, ora finale, argomento, stato video, stato PDF]`: il marcatore `"m"` in posizione 5 indica il video mancante e quello in posizione 6 il PDF mancante. `non previsti` indica un corso PDF-only.
 - La colonna **Indice cliccabile** riassume, per ogni corso, i risultati del file `documentazione/indici-book.csv`: `sì` se tutti i volumi hanno l’indice, `no` se nessuno lo ha, e `parziale (n/totale)` negli eventuali casi misti.

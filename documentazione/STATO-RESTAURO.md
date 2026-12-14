@@ -1,5 +1,7 @@
 # Stato del restauro — HomePage2026
 
+> Documento storico del luglio 2026. Per lo stato attuale vedere [PROGETTO.md](../PROGETTO.md) e [TODO-sito.md](TODO-sito.md).
+
 ## Stato generale
 
 La versione **2.0.0** è stata completata, committata, pubblicata e taggata.

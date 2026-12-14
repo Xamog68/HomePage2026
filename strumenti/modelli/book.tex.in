@@ -1,0 +1,137 @@
+% !TEX TS-program = pdflatex
+
+\documentclass[a4paper,12pt]{book}
+\usepackage[final]{pdfpages}
+\usepackage{xcolor}
+\usepackage[linktocpage=true,linkbordercolor=cyan]{hyperref}
+\usepackage[utf8]{inputenc}
+\usepackage[italian]{babel}
+
+%%%%%%%%%%%%%%%%%%%%%%%
+%                     %
+%   Dati essenziali   %
+%                     %
+%%%%%%%%%%%%%%%%%%%%%%%
+
+\newcommand{\NomeCorso}{@@NOME@@}
+\newcommand{\AnnoAccademico}{@@ANNO@@}
+\newcommand{\EtichettaAnno}{@@ETICHETTA@@}
+\newcommand{\Prefisso}{@@PREFISSO@@}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%
+%                       %
+%   Dimensioni pagina   %
+%                       %
+%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage[text={17.5 cm, 23.9 cm},centering]{geometry}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%                              %
+%   Spazio extra nell'indice   %
+%                              %
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage{tocloft}
+\renewcommand\cftsecafterpnum{\vskip @@SPAZIO@@}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%
+%                        %
+%   Comandi essenziali   %
+%                        %
+%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\newcommand{\AggiungiFile}[3]{
+\renewcommand{\Foot}{Lezione #1}
+\includepdf[frame,pages=-,width=\textwidth,pagecommand={},link=true,%
+addtotoc={1,section,4,{\noexpand\textbf{Lezione #1}. #2},#3}]%
+{../Pdf/\Prefisso#1.pdf}
+}
+
+\newcommand{\Foot}{}
+
+\title{\huge{\textbf{\EtichettaAnno\ \AnnoAccademico  \\ \NomeCorso }}\bigskip\\
+{\LARGE \textbf{Stampato integrale delle lezioni}}@@VOLUME_TITOLO@@
+}
+
+\author{Massimo Gobbino}
+
+\date{}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%                         %
+%   Headers and footers   %
+%                         %
+%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\makeatletter
+
+% Le pagine bianche inserite per rispettare la parita' restano senza header.
+\renewcommand{\cleardoublepage}{%
+  \clearpage
+  \if@twoside
+    \ifodd\c@page
+    \else
+      \hbox{}%
+      \thispagestyle{empty}%
+      \newpage
+      \if@twocolumn
+        \hbox{}%
+        \newpage
+      \fi
+    \fi
+  \fi
+}
+
+\renewcommand{\@oddfoot}{\hfill \textbf{\Foot} \hfill}
+
+\renewcommand{\@evenfoot}{\@oddfoot}
+
+\renewcommand{\@evenhead}{%
+\arabic{page} \hfill \emph{\NomeCorso\ -- \EtichettaAnno\ \AnnoAccademico}}
+
+\renewcommand{\@oddhead}{%
+\emph{Stampato integrale delle lezioni@@VOLUME_HEADER@@}\hfill\arabic{page}}
+\makeatother
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%                             %
+%   Argomenti delle lezioni   %
+%                             %
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+@@ARGOMENTI@@
+
+%%%%%%%%%%%%%%%%%%%%%%%%
+%                      %
+%   Inizio documento   %
+%                      %
+%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+\maketitle
+
+\clearpage
+
+\thispagestyle{empty}
+
+\clearpage
+
+\cleardoublepage
+
+\subpdfbookmark{Indice}{indice}
+
+\tableofcontents
+
+\cleardoublepage
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%                                                                        %
+%   Aggiunta file delle lezioni                                          %
+%                                                                        %
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+@@INCLUSIONI@@
+
+\end{document}

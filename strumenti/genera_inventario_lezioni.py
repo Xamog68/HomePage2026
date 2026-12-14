@@ -15,84 +15,11 @@ import tempfile
 
 HOME = Path(__file__).resolve().parent.parent
 
-CORSI = (
-    Path.home()
-    / "OneDrive - University of Pisa"
-    / "VideoLezioni"
-    / "Corsi_Universitari"
-)
-
-REC = (
-    Path.home()
-    / "OneDrive - University of Pisa"
-    / "Recording_Originali"
-    / "Lezioni_Universitarie"
-)
+from percorsi_locali import VIDEO as CORSI, RECORDING as REC, LIVE
+from dati_corsi import leggi_corsi
 
 JS = HOME / "js" / "corsi"
-
 OUT = HOME / "documentazione" / "INVENTARIO-LEZIONI.csv"
-
-
-# ============================================================
-# Corsi
-# ============================================================
-
-# Nome del file JS -> (famiglia, nome canonico del corso)
-
-CORSI_JS = {
-    "AL_14": ("AL", "AL_14"),
-    "AL_15": ("AL", "AL_15"),
-    "AL_19": ("AL", "AL_19"),
-    "AL_22": ("AL", "AL_22"),
-    "AL_23": ("AL", "AL_23"),
-    "AL_24": ("AL", "AL_24"),
-
-    "AM12_07": ("AM12", "AM12_07"),
-    "AM12_08": ("AM12", "AM12_08"),
-
-    "AM1_09": ("AM1", "AM1_09"),
-    "AM1_10": ("AM1", "AM1_10"),
-    "AM1_11": ("AM1", "AM1_11"),
-    "AM1_12": ("AM1", "AM1_12"),
-    "AM1_13": ("AM1", "AM1_13"),
-    "AM1_15": ("AM1", "AM1_15"),
-    "AM1_17": ("AM1", "AM1_17"),
-    "AM1_25": ("AM1", "AM1_25"),
-    "AM1_26": ("AM1", "AM1_26"),
-
-    "AM2_07": ("AM2", "AM2_07"),
-    "AM2_14": ("AM2", "AM2_14"),
-    "AM2_16": ("AM2", "AM2_16"),
-    "AM2_18": ("AM2", "AM2_18"),
-    "AM2_20": ("AM2", "AM2_20"),
-    "AM2_21": ("AM2", "AM2_21"),
-    "AM2_23": ("AM2", "AM2_23"),
-    "AM2_24": ("AM2", "AM2_24"),
-
-    "CdV_16": ("CdV", "CdV_16"),
-    "CdV_17": ("CdV", "CdV_17"),
-    "CdV_18": ("CdV", "CdV_18"),
-
-    "Freiberg_17": ("Freiberg", "Freiberg_17"),
-
-    "IstAM_19": ("IstAM", "IstAM_19"),
-    "IstAM_20": ("IstAM", "IstAM_20"),
-    "IstAM_21": ("IstAM", "IstAM_21"),
-    "IstAM_22": ("IstAM", "IstAM_22"),
-
-    "PCM_07": ("Precorsi", "PCM_07"),
-    "PCM_08": ("Precorsi", "PCM_08"),
-    "PCM_09": ("Precorsi", "PCM_09"),
-    "PCM_25": ("Precorsi", "PCM_25"),
-
-    "SAnna_10": ("SAnna", "SA_10"),
-    "SAnna_11": ("SAnna", "SA_11"),
-    "SAnna_12": ("SAnna", "SA_12"),
-    "SAnna_13": ("SAnna", "SA_13"),
-    "SAnna_14": ("SAnna", "SA_14"),
-    "SAnna_15": ("SAnna", "SA_15"),
-}
 
 
 # ============================================================
@@ -147,43 +74,6 @@ def controlla_radici():
     ]:
         if not path.is_dir():
             errore(f"{nome} non trovato: {path}")
-
-
-def dati_da_js(path):
-    """
-    Restituisce:
-        lezioni = insieme dei numeri di lezione
-        missing = insieme delle lezioni storicamente marcate 'm'
-
-    Vengono considerate solo le assegnazioni Lezioni[n] = [...].
-    Ricevimenti, compitini e altre strutture non entrano.
-    """
-
-    text = path.read_text(encoding="utf-8", errors="replace")
-
-    lezioni = set()
-    missing = set()
-
-    rx = re.compile(
-        r"\bLezioni\s*\[\s*(\d+)\s*\]\s*=\s*\[(.*?)\]\s*;",
-        re.S
-    )
-
-    for m in rx.finditer(text):
-        n = int(m.group(1))
-        contenuto = m.group(2)
-
-        if n <= 0:
-            continue
-
-        lezioni.add(n)
-
-        # Qualunque "m" nella definizione della lezione indica
-        # un missing documentato storicamente nel sito.
-        if re.search(r'["\']m["\']', contenuto):
-            missing.add(n)
-
-    return lezioni, missing
 
 
 def files_per_lesson(
@@ -417,13 +307,13 @@ def confronta(rows, precedente):
     prima = indicizza(precedente)
     dopo = indicizza(nuovi)
 
-    if set(prima) != set(dopo):
-        mancanti = sorted(set(prima) - set(dopo))
-        aggiunte = sorted(set(dopo) - set(prima))
-        errore(
-            "L'universo delle lezioni e' cambiato: "
-            f"mancanti={mancanti[:10]}, aggiunte={aggiunte[:10]}"
-        )
+    mancanti = sorted(set(prima) - set(dopo))
+    aggiunte = sorted(set(dopo) - set(prima))
+    if mancanti:
+        errore(f"Lezioni storiche scomparse: {mancanti[:10]}")
+    print(f"Nuove lezioni: {len(aggiunte)}")
+    if aggiunte:
+        print("Nuove lezioni per corso:", dict(Counter(c for c, n in aggiunte)))
 
     transizioni = Counter()
     modifiche = []
@@ -546,26 +436,25 @@ def genera_rows():
 
     rows = []
 
-    for jsstem, (famiglia, corso) in CORSI_JS.items():
-
-        jsfile = JS / f"{jsstem}.js"
-
-        if not jsfile.is_file():
-            errore(f"JS non trovato: {jsfile}")
-
-        lezioni, missing_js = dati_da_js(jsfile)
-
-        if not lezioni:
-            errore(f"Nessuna lezione trovata in {jsfile}")
-
+    for dati in leggi_corsi():
+        parti = dati["archivio"].split("/")
+        if len(parti) != 2 or any(p in ("", ".", "..") for p in parti):
+            errore(f"ArchivioCorso inatteso: {dati['archivio']}")
+        famiglia, corso = parti
+        lezioni = {r["indice"] for r in dati["lezioni"]}
+        missing_js = {r["indice"] for r in dati["lezioni"]
+                      if "m" in r["dati"][5:7]}
         cdir = CORSI / famiglia / corso
         rdir = REC / famiglia / corso
-
+        live = LIVE / corso
+        if live.is_dir():
+            if cdir.is_dir() or rdir.is_dir():
+                errore(f"Corso presente sia in Live sia in archivio: {corso}")
+            cdir, rdir = live, live / "Camrec"
         if not cdir.is_dir():
             errore(f"Cartella corso non trovata: {cdir}")
-
         if not rdir.is_dir():
-            errore(f"Placeholder recording non trovato: {rdir}")
+            errore(f"Cartella recording non trovata: {rdir}")
 
         pdf = files_per_lesson(cdir / "Pdf", corso, "pdf")
         avi = files_per_lesson(cdir / "Avi", corso, "avi")
