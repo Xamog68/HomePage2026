@@ -49,3 +49,42 @@ Non correggere dati storici sospetti senza fonte e commit dedicato.
 - Registro: modello XLS originale con date/orari numerici; niente conversioni alla cieca.
 - OneDrive: Live per corsi attivi; Camrec originali nel ramo Recording_Originali, tutto il resto in VideoLezioni.
 - ZIP e rumenta nei Downloads, non sul Desktop.
+
+## Riorganizzazione strutturale del repository
+
+Progetto da affrontare in una sessione dedicata,
+eventualmente mediante ChatGPT Work.
+
+### Obiettivi
+
+- Ridurre drasticamente l'affollamento della directory radice.
+- Separare il sito pubblico dall'ambiente di manutenzione.
+- Raggruppare gli strumenti per funzione.
+- Separare documentazione corrente e documentazione storica.
+- Individuare script obsoleti, duplicati e residui sperimentali.
+- Rendere esplicita e ripetibile la procedura di pubblicazione.
+
+### Metodo di lavoro
+
+1. Inventario completo dei file, anche non tracciati da Git.
+2. Classificazione funzionale di ogni file.
+3. Analisi delle dipendenze e dei percorsi relativi.
+4. Proposta della nuova struttura, da approvare prima
+   di effettuare gli spostamenti.
+5. Riorganizzazione mediante git mv.
+6. Adeguamento di script, configurazioni e documentazione.
+7. Collaudo sistematico e confronto prima/dopo.
+
+### Vincoli inderogabili
+
+- Nessuna modifica degli URL pubblici esistenti.
+- Nessuna perdita di materiale storico.
+- Conservazione dei redirect.
+- Nessuna modifica non necessaria dei contenuti didattici.
+- Nessuna pubblicazione accidentale di strumenti interni.
+- Lavorare su un branch dedicato.
+- Nessun deploy sul server prima del collaudo e
+  dell'approvazione finale.
+
+La struttura definitiva non è ancora decisa.
+Evitare riorganizzazioni puramente cosmetiche.
