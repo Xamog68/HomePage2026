@@ -92,6 +92,12 @@ Lezioni[59] = [ "59", "03/12/2026", "09:00", "10:00", "Introduzione agli integra
 Lezioni[60] = [ "60", "03/12/2026", "10:00", "11:00", "Criteri di convergenza per integrali impropri: confronto, confronto asintotico (casi standard e casi limite), assoluta integrabilità. Primi esempi di applicazione." ];
 Lezioni[61] = [ "61", "03/12/2026", "14:00", "15:00", "Integrali impropri con problemi in punti diversi dall'origine. Un integrale improprio all'infinito può convergere senza che la funzione tenda a zero." ];
 Lezioni[62] = [ "62", "03/12/2026", "15:00", "16:00", "Utilizzo delle simmetrie per il calcolo di integrali. Esercizi misti sul calcolo di integrali e integrali impropri. Esempio che giustifica la mancata compensazione tra pezzi divergenti negli integrali impropri." ];
+Lezioni[63] = [ "63", "09/12/2026", "14:00", "15:00", "Integrali oscillanti: esempi classici (integrali di Dirichlet e di Fresnel) trattati mediante integrazione per parti. Criterio di Dirichlet (versione con la monotonia e con la variazione limitata). Metodo dei triangolini (o rettangolini) per mostrare la non assoluta integrabilità degli esempi precedenti." ];
+Lezioni[64] = [ "64", "09/12/2026", "15:00", "16:00", "Lemma di sommazione per parti di Abel. Criterio di Dirichlet per serie. Esercizi sullo studio della convergenza di integrali oscillanti." ];
+Lezioni[65] = [ "65", "10/12/2026", "09:00", "10:00", "Confronto serie-integrali. Convergenza della serie armonica generalizzata per opportuni valori del parametro: dimostrazione via serie-integrali. Giustificazione della stessa disuguaglianza via convessità. Esempio di applicazione." ];
+Lezioni[66] = [ "66", "10/12/2026", "10:00", "11:00", "Esercizi basati sul confronto serie-integrali: stima della crescita di somme parziali, stima dall'alto per code di serie convergenti. Somme parziali della serie armonica e costante di Eulero-Mascheroni." ];
+Lezioni[67] = [ "67", "14/12/2026", "11:00", "12:00", "Esempi di studio di funzioni integrali. Derivata di un integrale in cui i due estremi di integrazione dipendono dal parametro." ];
+Lezioni[68] = [ "68", "14/12/2026", "12:00", "13:00", "Esercizi su funzioni integrali, confronto serie-integrali. Un'escursione nella zeta di Riemann, dalla serie all'estensione alla striscia critica, passando per il polo." ];
 
 
 /* ============================================================
@@ -114,8 +120,7 @@ Lezioni[__] = [ "__", "09/12/2026", "14:00", "15:00", "" ];
 Lezioni[__] = [ "__", "09/12/2026", "15:00", "16:00", "" ];
 Lezioni[__] = [ "__", "10/12/2026", "09:00", "10:00", "" ];
 Lezioni[__] = [ "__", "10/12/2026", "10:00", "11:00", "" ];
-Lezioni[__] = [ "__", "14/12/2026", "11:00", "12:00", "" ];
-Lezioni[__] = [ "__", "14/12/2026", "12:00", "13:00", "" ];
+
 Lezioni[__] = [ "__", "16/12/2026", "14:00", "15:00", "" ];
 Lezioni[__] = [ "__", "16/12/2026", "15:00", "16:00", "" ];
 Lezioni[__] = [ "__", "17/12/2026", "09:00", "10:00", "" ];
@@ -136,11 +141,7 @@ Lezioni[__] = [ "__", "23/12/2026", "15:00", "16:00", "" ];
 
 Classi di regolarità mai fatte!
 
-57. Integrazione delle funzioni razionali: descrizione dell'algoritmo, integrazione dei fratti semplici.
-58. Precisazioni sui passi dell'algoritmo per integrare le funzioni razionali: fattorizzazione reale di polinomi, dimostrazione della decomposizione in fratti semplici, trucco per risolvere velocemente il sistema lineare.
-59. Sostituzioni razionalizzanti: funzioni razionali di esponenziali, radici qualunque di funzioni razionali di primo grado, radici quadrate di polinomi di secondo grado.
-60. Sostituzioni razionalizzanti: formule parametriche per le funzioni razionali di seno e coseno. Interpretazione delle sostituzioni razionalizzanti in termini di parametrizzazioni razionali di curve algebriche.
-65. Esempi classici di integrali oscillanti (integrali di Dirichlet e di Fresnel) trattati mediante integrazione per parti. Metodo dei triangolini (o rettangolini) per mostrare la non assoluta integrabilità degli stessi.
+65. Esempi classici di integrali oscillanti (integrali di Dirichlet e di Fresnel) trattati mediante integrazione per parti. 
 66. Criterio di Dirichlet per la convergenza di integrali impropri e di serie. Lemma di Abel (sommazione per parti).
 67. Confronto serie-integrali e applicazioni (convergenza di serie, stima di sommatorie, stima delle code di serie).
 68. Esempi di studio di funzioni integrali.
