@@ -88,3 +88,11 @@ eventualmente mediante ChatGPT Work.
 
 La struttura definitiva non è ancora decisa.
 Evitare riorganizzazioni puramente cosmetiche.
+
+## Grandi progetti futuri — Wishful Thinking 2027
+
+Progetti documentati ma non ancora avviati.
+
+- [ ] [Grande Riforma Urbanistica](progetti/RIFORMA-URBANISTICA.md)
+- [ ] [Grande Bonifica dei Book](progetti/BONIFICA-BOOK.md)
+- [ ] [Grande Archivio delle Prove d'Esame](progetti/ARCHIVIO-PROVE-ESAME.md)
